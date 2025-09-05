@@ -1,0 +1,11 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+<h1>Abhinaw Ride Agency</h1>
+
+{% for vehicle in vehicle_list %}
+  <a href="{{ vehicle.route }}">
+    {{ vehicle.brand }} {{ vehicle.model }}, {{ vehicle.year }}
+  </a><br>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,18 @@
+[
+ {
+  "discription": "A 2-wheeler vehicle",
+  "docstatus": 0,
+  "doctype": "vehicle type",
+  "is_standard": 1,
+  "modified": "2025-09-02 12:07:12.608081",
+  "name": "Two wheeler"
+ },
+ {
+  "discription": "truck which are heavy",
+  "docstatus": 0,
+  "doctype": "vehicle type",
+  "is_standard": 1,
+  "modified": "2025-09-02 12:06:37.522132",
+  "name": "Heavy truck"
+ }
+]

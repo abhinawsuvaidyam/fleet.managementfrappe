@@ -24,6 +24,20 @@ app_license = "mit"
 # Includes in <head>
 # ------------------
 
+fixtures=[
+   {
+        "dt":"vehicle type",
+    "filters":{
+        "is_standard":1
+    }
+   }
+]
+
+
+
+
+
+
 # include js, css files in header of desk.html
 # app_include_css = "/assets/library_management/css/library_management.css"
 # app_include_js = "/assets/library_management/js/library_management.js"
@@ -132,13 +146,11 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+	"Blog Post":{
+        "before_insert":"library_management.api.hendle_new_blog_post"
+    }
+}
 
 # Scheduled Tasks
 # ---------------
